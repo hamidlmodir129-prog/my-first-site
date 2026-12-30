@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="منصة أُفُق — صفحة هبوط عربية عصرية وسريعة متجاوبة مع جميع الشاشات، مصممة بدعم كامل للاتجاه من اليمين إلى اليسار."
+    />
+    <title>أُفُق | حلول رقمية عربية عصرية</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner" id="header-inner">
+        <a class="site-logo" href="#" aria-label="أُفُق - الصفحة الرئيسية">
+          <svg
+            class="logo-mark"
+            width="34"
+            height="34"
+            viewBox="0 0 64 64"
+            fill="none"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="logo-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0f766e" />
+                <stop offset="100%" stop-color="#0ea5e9" />
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="16" fill="url(#logo-grad)" />
+            <path d="M20 42C20 30 28 22 44 22C44 34 36 42 20 42Z" fill="#ffffff" fill-opacity="0.95" />
+            <circle cx="42" cy="40" r="5" fill="#ffffff" fill-opacity="0.75" />
+          </svg>
+          <span class="logo-text">أُفُق</span>
+        </a>
+
+        <nav class="site-nav" aria-label="التنقل الرئيسي">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+            aria-label="فتح قائمة التنقل"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+            <span>القائمة</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="#hero" aria-current="page">الرئيسية</a></li>
+            <li><a href="#features">المميزات</a></li>
+            <li><a href="#workflow">كيف نعمل</a></li>
+            <li><a href="#pricing">الباقات</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+            <li class="menu-cta-item">
+              <a class="btn btn-primary btn-sm" href="#contact">ابدأ الآن</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- قسم البداية (Hero) -->
+      <section class="hero" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              إطلاق جديد • تجربة عربية متكاملة
+            </span>
+            <h1 class="hero-title">
+              ابنِ حضورك الرقمي
+              <span class="text-gradient">بسرعة وأناقة</span>
+              تليق بمشروعك
+            </h1>
+            <p class="hero-description">
+              منصة عربية متكاملة تمنحك الأدوات الحديثة لإطلاق صفحات هبوط عالية الأداء، متوافقة مع
+              الهواتف الذكية ومصممة بعناية لتجربة قراءة مريحة من اليمين إلى اليسار.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="#contact">
+                ابدأ رحلتك مجاناً
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 12H5" />
+                  <path d="m12 19-7-7 7-7" />
+                </svg>
+              </a>
+              <a class="btn btn-secondary btn-lg" href="#features">استكشف المميزات</a>
+            </div>
+            <ul class="hero-stats" aria-label="إحصائيات المنصة">
+              <li>
+                <strong>99.9%</strong>
+                <span>سرعة واستقرار</span>
+              </li>
+              <li>
+                <strong>+12 ألف</strong>
+                <span>مشروع نشط</span>
+              </li>
+              <li>
+                <strong>RTL</strong>
+                <span>دعم عربي أصيل</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="mockup-card">
+              <div class="mockup-topbar">
+                <div class="mockup-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="mockup-url">ofoq.vercel.app</span>
+              </div>
+              <div class="mockup-body">
+                <div class="mockup-metric">
+                  <div>
+                    <span class="metric-label">نمو الزيارات الشهرية</span>
+                    <strong class="metric-value">+148%</strong>
+                  </div>
+                  <span class="metric-pill">مباشر</span>
+                </div>
+                <div class="mockup-bars">
+                  <div class="bar" style="--h: 42%"></div>
+                  <div class="bar" style="--h: 64%"></div>
+                  <div class="bar" style="--h: 52%"></div>
+                  <div class="bar" style="--h: 78%"></div>
+                  <div class="bar" style="--h: 68%"></div>
+                  <div class="bar is-active" style="--h: 94%"></div>
+                </div>
+                <div class="mockup-list">
+                  <div class="mockup-row">
+                    <span class="row-icon">✓</span>
+                    <span>متجاوب مع شاشات الجوال</span>
+                    <span class="row-tag">100%</span>
+                  </div>
+                  <div class="mockup-row">
+                    <span class="row-icon">✓</span>
+                    <span>أداء فائق وتحميل فوري</span>
+                    <span class="row-tag">0.4 ث</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم المميزات -->
+      <section class="section section-alt" id="features">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">لماذا أُفُق؟</span>
+            <h2 class="section-title">كل ما تحتاجه في مكان واحد</h2>
+            <p class="section-subtitle">
+              تصميم مدروس يجمع بين البساطة والسرعة والمرونة ليمنح زوارك تجربة تصفح لا تُنسى على أي جهاز.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                  <path d="M12 18h.01" />
+                </svg>
+              </div>
+              <h3>متجاوب مع الجوال</h3>
+              <p>تخطيط مرن يتكيف تلقائياً مع الهواتف الذكية والأجهزة اللوحية وشاشات سطح المكتب دون أي قص أو تشوّه.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+              </div>
+              <h3>سرعة فائقة</h3>
+              <p>شيفرة خفيفة ونظيفة بدون تعقيدات زائدة، مما يضمن فتح الصفحة في أجزاء من الثانية وتحسين نتائج البحث.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 8 6 6" />
+                  <path d="m4 14 6-6 2-3" />
+                  <path d="M2 5h12" />
+                  <path d="M7 2h1" />
+                  <path d="m22 22-5-10-5 10" />
+                  <path d="M14 18h6" />
+                </svg>
+              </div>
+              <h3>دعم عربي أصيل (RTL)</h3>
+              <p>بنية CSS تعتمد على الخصائص المنطقية واتجاه RTL من الأساس مع خط عربي واضح ومريح للعين.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3>جاهز للنشر والتوسع</h3>
+              <p>هيكلة منظمة وسهلة التعديل تتيح لك إضافة أقسام جديدة أو ربطها بخدماتك الخلفية خلال دقائق.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم آلية العمل -->
+      <section class="section" id="workflow">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">آلية العمل</span>
+            <h2 class="section-title">ثلاث خطوات بسيطة للانطلاق</h2>
+            <p class="section-subtitle">
+              انتقل من الفكرة إلى موقع منشور على الإنترنت بأقل جهد ممكن وبجودة احترافية.
+            </p>
+          </div>
+
+          <ol class="steps-grid">
+            <li class="step-card">
+              <span class="step-number">01</span>
+              <h3>اختر القالب المناسب</h3>
+              <p>ابدأ بهيكل عربي جاهز يراعي التسلسل البصري وتجربة المستخدم من اللحظة الأولى.</p>
+            </li>
+            <li class="step-card">
+              <span class="step-number">02</span>
+              <h3>خصّص المحتوى والألوان</h3>
+              <p>عدّل النصوص والألوان والروابط بسهولة لتعكس هوية علامتك التجارية بوضوح.</p>
+            </li>
+            <li class="step-card">
+              <span class="step-number">03</span>
+              <h3>انشر وشارك الرابط</h3>
+              <p>ارفع مشروعك على GitHub وانشره على Vercel بضغطة زر مع شهادة أمان SSL تلقائية.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- قسم الباقات -->
+      <section class="section section-alt" id="pricing">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">الباقات</span>
+            <h2 class="section-title">خطط مرنة تناسب طموحك</h2>
+            <p class="section-subtitle">ابدأ مجاناً وطوّر باقتك متى ما احتجت إلى مزايا إضافية.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card">
+              <div class="pricing-head">
+                <h3>الباقة الأساسية</h3>
+                <p class="pricing-desc">مثالية للمشاريع الشخصية والتجارب الأولى.</p>
+                <div class="pricing-price">
+                  <span class="amount">مجاناً</span>
+                  <span class="period">/ للأبد</span>
+                </div>
+              </div>
+              <ul class="pricing-list">
+                <li>صفحة هبوط متجاوبة بالكامل</li>
+                <li>دعم كامل للاتجاه العربي RTL</li>
+                <li>نطاق فرعي مجاني عبر Vercel</li>
+              </ul>
+              <a class="btn btn-secondary btn-block" href="#contact">ابدأ مجاناً</a>
+            </article>
+
+            <article class="pricing-card is-featured">
+              <span class="popular-tag">الأكثر طلباً</span>
+              <div class="pricing-head">
+                <h3>باقة الأعمال</h3>
+                <p class="pricing-desc">للشركات الناشئة والفرق التي تبحث عن نمو أسرع.</p>
+                <div class="pricing-price">
+                  <span class="amount">49 ر.س</span>
+                  <span class="period">/ شهرياً</span>
+                </div>
+              </div>
+              <ul class="pricing-list">
+                <li>كل مزايا الباقة الأساسية</li>
+                <li>ربط نطاق مخصص مع SSL تلقائي</li>
+                <li>تحليلات أداء وزيارات متقدمة</li>
+                <li>دعم فني أولوية على مدار الساعة</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#contact">اختر باقة الأعمال</a>
+            </article>
+
+            <article class="pricing-card">
+              <div class="pricing-head">
+                <h3>باقة المؤسسات</h3>
+                <p class="pricing-desc">حلول مخصصة للفرق الكبيرة والمشاريع المتقدمة.</p>
+                <div class="pricing-price">
+                  <span class="amount">149 ر.س</span>
+                  <span class="period">/ شهرياً</span>
+                </div>
+              </div>
+              <ul class="pricing-list">
+                <li>صفحات ومشاريع غير محدودة</li>
+                <li>تكامل مباشر مع الأنظمة البرمجية</li>
+                <li>اتفاقية مستوى خدمة مضمونة</li>
+              </ul>
+              <a class="btn btn-secondary btn-block" href="#contact">تواصل للمبيعات</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم التواصل -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="cta-box">
+            <div class="cta-copy">
+              <h2>جاهز لإطلاق مشروعك القادم؟</h2>
+              <p>
+                اترك بريدك الإلكتروني وسنتواصل معك فوراً لمساعدتك في البدء وإطلاق صفحتك الأولى.
+              </p>
+            </div>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <label class="sr-only" for="email-input">البريد الإلكتروني</label>
+                <input
+                  id="email-input"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="أدخل بريدك الإلكتروني..."
+                />
+                <button class="btn btn-primary" type="submit">أرسل الآن</button>
+              </div>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">أُفُق</span>
+          <p>صفحة هبوط عربية عصرية مصممة للسرعة والبساطة.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#features">المميزات</a></li>
+          <li><a href="#workflow">آلية العمل</a></li>
+          <li><a href="#pricing">الباقات</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+        <p class="footer-copy">© 2026 أُفُق. جميع الحقوق محفوظة.</p>
+      </div>
+    </footer>
+  </body>
+</html>
